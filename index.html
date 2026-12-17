@@ -48,14 +48,15 @@
             <div class="textoderecha">
                 <h2>Tu primera ola está más cerca de lo que crees</h2>
                 <p>Damos clase en la playa de El Palmar todos los días del verano, con grupos pequeños y monitores
-                    titulados.No hace falta que sepas nada: solo saber nadar y tener ganas.</p>
-                <p>Salimos con marea baja, cuando las olas rompen más suaves y la arena está cerca.</p>
+                titulados.
+                No hace falta que sepas nada: solo saber nadar y tener ganas.</p>
+                <p>Salimos con <strong class="marea">marea baja</strong>, cuando las olas rompen más suaves y la arena está cerca.</p>
                 <p>Si el mar no está bien, cambiamos el día sin coste.</p>
             </div>
             <div class="Limpiar"></div>
         </div>
 
-
+<div class="contenidotablaylista">
         <!--Tabla-->
         <div class="tabla">
             <h2>Un dia en la escuela</h2>
@@ -93,7 +94,6 @@
                     <td class="celeste">Pico norte</td>
                 </tr>
             </table>
-            <div class="Limpiar"></div>
         </div>
 
         <!--Lista-->
@@ -113,13 +113,16 @@
                 </ul>
                 <li>Muchas ganas de mojarte</li>
             </ul>
-            <div class="Limpiar"></div>
         </div>
+        <div class="Limpiar"></div>
+    </div>
+        
+    <!--Formulario-->
 
-        <!--Formulario-->
-
+<div class="formulario">
         <h2>Reserva tu plaza</h2>
         <form action="#" method="post">
+            <div class="tusdatos">
             <fieldset>
                 <legend>Tus datos</legend>
                 <label>Nombre y apellidos: </label>
@@ -129,6 +132,10 @@
                 <label>Correo electrónico (obligatorio): </label>
                 <input type="email" required placeholder="Introduce tu correo electrónico">
             </fieldset>
+            
+            </div>
+
+            <div class="tucurso">
 
             <fieldset>
                 <legend>Tu curso</legend>
@@ -138,15 +145,30 @@
                     <option value="2">1º SMR</option>
                     <option value="3">2º SMR</option>
                 </select>
+            </br>
+            </br>
                 <label>¿Sabes nadar?</label>
                 <input type="radio" name="nadar" value="Sí">Sí
                 <input type="radio" name="nadar" value="No">No
             </fieldset>
+            
+            </div>
+
+            <div class="Limpiar"></div>
+            
+        <!--Acepto-->
+        <div class="botones-acepto">
+
             <label>Acepto las normas de la escuela</label>
             <input type="checkbox" value="Acepto">
+        <!--Botones-->
             <button type="submit" class="botones">Reservar</button>
             <button type="reset" class="botones">Limpiar</button>
-        </form>
+            
+        </div>
+        
+    </form>
     </div>
+</div>
 </body>
 </html>

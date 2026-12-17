@@ -84,7 +84,10 @@ img{
     color: white;
     text-align: center;
 }
-/* cabecera y menu*/
+/* cabecera y menu (fin)*/
+
+
+
 
 /*imagen larga y texto derecha*/
 
@@ -106,16 +109,23 @@ img{
     float: right;
     margin: 10px;
 }
+/*imagen larga y texto derecha (fin)*/
+
+
+
 
 /*Tabla*/
+/*Tabla y lista*/
 
 .tabla{
-   background-color: #f6e7cb;
+    float: left;
+    width: 80%;
 }
 
 table{
     text-align: center;
-    
+    width: 80%;
+    height: 200px;
 }
 
 .azul-blanco{
@@ -129,7 +139,7 @@ table{
 }
 
 .celeste{
-    color: white;
+    color: black;
     background-color: lightcyan;
 }
 
@@ -142,3 +152,68 @@ table{
     background-color: lightgoldenrodyellow;
     color: black;
 }
+/*Tabla (fin)*/
+
+
+/*Lista*/
+
+.lista{
+    padding: 20px;
+    background-color: #d5ecea;
+    width: 20%;
+    float: right;
+}
+
+.contenidotablaylista{
+      background-color: #f6e7cb;
+      padding: 10px;
+      margin: 5px;
+}
+/*Lista (fin)*/
+/*Tabla y lista (fin)*/
+
+
+/*Formulario*/
+
+.formulario{
+    background-color: #d5ecea;
+}
+
+form{
+    background-color: white;
+}
+
+.tusdatos{
+    float: left;
+    margin-right: 10px;
+    width: 70%;
+    padding: 10px;
+}
+
+.tucurso{
+    float: right;
+    width: 29%;
+    padding: 10px;
+}
+
+.botones-acepto{
+    margin-bottom: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+button{
+    background-color: #e75231;
+    color: white;
+    padding: 10px;
+    border-radius: 9px;
+}
+
+.marea{
+    border: #f02c00 3px dotted;
+    border-radius: 5px;
+    background-color: #fa74563b;
+    padding: 5px;
+}
+
+/*Formulario (FIN)*/
