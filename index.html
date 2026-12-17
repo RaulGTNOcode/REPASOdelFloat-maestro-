@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Dosis:wght@400;700&display=swap"
+        rel="stylesheet">
+    <title>Repaso_Float/Raúl Reyes Bermúdez</title>
+</head>
+<body>
+    <div class="pagina">
+        <div class="cabecera">
+            <!--Imagencabecera-->
+            <div class="imagen-cabecera">
+                <img src="images/logo.png" alt="imagen de la cabecera">
+            </div>
+
+            <!--La ola Retinta-->
+            <div class="ola-cabecera">
+                <h2 class="textoola">La Ola Retinta</h2>
+                <p class="textoola">Escuela de surf en El Palmar, Vejer</p>
+            </div>
+
+            <!--Verano 2027-->
+            <div class="verano-cabecera">
+                <h2 class="textoverano">Verano 2027</h2>
+                <p class="veranop">Grupos de 6 personas como máximo</p>
+            </div>
+            <div class="Limpiar"></div>
+        </div>
+
+        <!--Menú-->
+        <div class="menu">
+            <ul>
+                <li><a href="#">La escuela</a></li>
+                <li><a href="#">Horario</a></li>
+                <li><a href="#">Material</a></li>
+                <li><a href="#">Reserva</a></li>
+            </ul>
+            <div class="Limpiar"></div>
+        </div>
+
+        <!--Parte de la imagen larga y texto a la derecha-->
+        <div class="contenido">
+            <div><img src="images/clase.png" alt="imagendesurf" class="imagensurf"></div>
+            <div class="textoderecha">
+                <h2>Tu primera ola está más cerca de lo que crees</h2>
+                <p>Damos clase en la playa de El Palmar todos los días del verano, con grupos pequeños y monitores
+                    titulados.No hace falta que sepas nada: solo saber nadar y tener ganas.</p>
+                <p>Salimos con marea baja, cuando las olas rompen más suaves y la arena está cerca.</p>
+                <p>Si el mar no está bien, cambiamos el día sin coste.</p>
+            </div>
+            <div class="Limpiar"></div>
+        </div>
+
+
+        <!--Tabla-->
+        <div class="tabla">
+            <h2>Un dia en la escuela</h2>
+
+            <table border="2">
+                <tr>
+                    <th rowspan="2" class="azul-blanco">Hora</th>
+                    <th colspan="3" class="azul-blanco">Clases</th>
+                </tr>
+
+                <tr>
+                    <th class="azul-blanco">Grupo</th>
+                    <th class="azul-blanco">Lugar</th>
+                </tr>
+
+                <tr>
+                    <td class="Horas-azul">10:00</td>
+                    <td class="celeste">Iniciacion</td>
+                    <td rowspan="2" class="espuma">Zona de espuma</td>
+                </tr>
+
+                <tr>
+                    <td class="Horas-azul">12:00</td>
+                    <td class="celeste">iniciación, segundo turno</td>
+                </tr>
+
+                <tr>
+                    <td class="Horas-azul">14:00</td>
+                    <td colspan="3" class="amarillo">Descanso para comer</td>
+                </tr>
+
+                <tr>
+                    <td class="Horas-azul">17:00</td>
+                    <td class="celeste">Olas verdes</td>
+                    <td class="celeste">Pico norte</td>
+                </tr>
+            </table>
+            <div class="Limpiar"></div>
+        </div>
+
+        <!--Lista-->
+        <div class="lista">
+            <h2>Qué hace falta</h2>
+            <ul>
+                <li>Lo que traes tú</li>
+                <ul>
+                    <li type="circle">Bañador y toalla</li>
+                    <li type="circle">Crema solar</li>
+                    <li type="circle">Agua</li>
+                </ul>
+                <li>Lo que te dejamos</li>
+                <ul>
+                    <li type="circle">Tabla</li>
+                    <li type="circle">Traje de neopreno</li>
+                </ul>
+                <li>Muchas ganas de mojarte</li>
+            </ul>
+            <div class="Limpiar"></div>
+        </div>
+
+        <!--Formulario-->
+
+        <h2>Reserva tu plaza</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <label>Nombre y apellidos: </label>
+                <input type="text" required placeholder="Introduce tu Nombre y Apellidos">
+                </br>
+                </br>
+                <label>Correo electrónico (obligatorio): </label>
+                <input type="email" required placeholder="Introduce tu correo electrónico">
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu curso</legend>
+                <label>Curso que prefieres</label>
+                <select name="menu">
+                    <option value="1">Selecciona un curso</option>
+                    <option value="2">1º SMR</option>
+                    <option value="3">2º SMR</option>
+                </select>
+                <label>¿Sabes nadar?</label>
+                <input type="radio" name="nadar" value="Sí">Sí
+                <input type="radio" name="nadar" value="No">No
+            </fieldset>
+            <label>Acepto las normas de la escuela</label>
+            <input type="checkbox" value="Acepto">
+            <button type="submit" class="botones">Reservar</button>
+            <button type="reset" class="botones">Limpiar</button>
+        </form>
+    </div>
+</body>
+</html>

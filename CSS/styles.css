@@ -1,0 +1,144 @@
+*{
+    box-sizing: border-box;
+}
+
+.Limpiar{
+    clear: both;
+}
+
+body{
+    background-color: aquamarine;
+    padding: 15px;
+    margin: 24px auto;
+    width: 92%;
+   
+}
+
+.pagina{
+    background-color: #d5ecea;
+    padding: 10px;
+    margin: 25px auto;
+}
+
+/* cabecera y menu*/
+
+.cabecera{
+    background-color: 	#123c4a;
+    padding: 15px;
+}
+
+.imagen-cabecera{
+    float: left;
+    width: 20%;
+}
+
+img{
+    width: 30%;
+}
+
+.ola-cabecera{
+    float: left;
+    width: 40%;
+}
+
+.verano-cabecera{
+    float: right;
+    width: 32%;
+}
+
+.textoola{
+    color: white;
+    text-align: left;
+}
+
+.textoverano{
+    color: #f4b942;
+    text-align: right;
+}
+
+.veranop{
+    color: white;
+    text-align: right;
+}
+
+.menu{
+    background-color: #ef5b3a;
+    padding: 9px;
+}
+
+.menu ul{
+    margin: 0;
+    padding: 0;
+}
+
+.menu li{
+    list-style: none;
+}
+
+.menu a{
+    padding: 2px;
+    float: left;
+    display: block;
+    text-decoration: none;
+    width: 25%;
+    color: white;
+    text-align: center;
+}
+/* cabecera y menu*/
+
+/*imagen larga y texto derecha*/
+
+.contenido{
+    background-color: white;
+}
+
+.imagensurf{
+    width: 500px;
+    display: block;
+    float: left;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+
+.textoderecha{
+    padding: 10px;
+    float: right;
+    margin: 10px;
+}
+
+/*Tabla*/
+
+.tabla{
+   background-color: #f6e7cb;
+}
+
+table{
+    text-align: center;
+    
+}
+
+.azul-blanco{
+    color: white;
+    background-color: #1a7f86;
+}
+
+.Horas-azul{
+    color: white;
+    background-color: lightblue;
+}
+
+.celeste{
+    color: white;
+    background-color: lightcyan;
+}
+
+.espuma{
+    color: white;
+    background-color: blue;
+}
+
+.amarillo{
+    background-color: lightgoldenrodyellow;
+    color: black;
+}
